@@ -14,7 +14,3 @@ p {
     text-align: center;
     margin: 10px 0;
 }
-
-::backdrop {
-    background-color: rgba(0, 0, 0, 0.8);
-}
